@@ -1,0 +1,22 @@
+{
+  "name": "click-counter",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest",
+    "build": "vite build",
+    "deploy": "gh-pages -d dist"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.32.1",
+  "devDependencies": {
+    "gh-pages": "^6.3.0",
+    "happy-dom": "^20.8.9",
+    "vite": "^8.0.3",
+    "vitest": "^4.1.2"
+  }
+}
